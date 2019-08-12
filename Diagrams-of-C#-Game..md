@@ -12,4 +12,10 @@ There is a consistent pixel art aesthetic (most images are taken from pixelartma
 
 **This diagram depicts how form graphics will be drawn onto the form**
 
-![Diagram graphics](https://user-images.githubusercontent.com/51890733/62902396-93eba380-bdb3-11e9-8823-c3b412069ff7.png)
+I've used open source pixel sprites from the internet (pixelartmaker.com) for my choice of graphics.
+
+I have created a gif array loop for the asteroid gifs and oxygen gifs for  more visually stimulating/engaging graphics.
+
+To visually communicate to the end user a positive or negative interaction, e.g, collecting oxygen or colliding with an asteroid, I have created two graphics that will highlight the player with a red or green overlay when these instances occur.
+
+![Diagram graphics](https://user-images.githubusercontent.com/51890733/62902956-512acb00-bdb5-11e9-8412-ceec648c1fe7.png)
