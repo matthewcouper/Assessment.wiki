@@ -9,3 +9,7 @@ To engage the end user, I've added a text box that allows the user to input a pe
 There is a consistent pixel art aesthetic (most images are taken from pixelartmaker.com, an open source/copyright free site) for visual appeal.
 
 ![Diagram of game](https://user-images.githubusercontent.com/51890733/62839538-5f0e1c80-bcdf-11e9-885a-b46fea0a34a2.PNG)
+
+**This diagram depicts how form graphics will be drawn onto the form**
+
+![Diagram graphics](https://user-images.githubusercontent.com/51890733/62902396-93eba380-bdb3-11e9-8823-c3b412069ff7.png)
