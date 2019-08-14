@@ -3,7 +3,7 @@
 ![player](https://user-images.githubusercontent.com/51890733/62987814-ae964900-be95-11e9-96d4-67819f4b68e3.png)
 
 
-_Controls_
+_Left, right, up, and down controls_
 
         {
             if (left) // if left arrow pressed
