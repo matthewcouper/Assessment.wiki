@@ -19,3 +19,8 @@ I have created a gif array loop for the asteroid gifs and oxygen gifs for  more 
 To visually communicate to the end user a positive or negative interaction, e.g, collecting oxygen or colliding with an asteroid, I have created two graphics that will highlight the player with a red or green overlay when these instances occur.
 
 ![Diagram graphics](https://user-images.githubusercontent.com/51890733/62902956-512acb00-bdb5-11e9-8412-ceec648c1fe7.png)
+
+**These diagrams show the process of the animations used in the game and how they are cycled through using the array function.**
+
+![Diagram of oxygen animation](https://user-images.githubusercontent.com/51890733/62986628-8a843900-be90-11e9-9e9b-51d83bf31f81.PNG)
+![Diagram of planet animation](https://user-images.githubusercontent.com/51890733/62986631-8c4dfc80-be90-11e9-8b3a-485c0c235ccb.PNG)
