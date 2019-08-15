@@ -7,14 +7,18 @@
 bool left, right, up, down;
 
 Rectangle areaSpaceship;
+
 Rectangle areaCollision;
 
 g.DrawImage(player, areaSpaceship);
+
 g.DrawImage(collision, areaCollision);
 
 int x2 = 260, y2 = 350
 
  Image player = Image.FromFile(Application.StartupPath + @"\player.png");
+
+ Image collision = Image.FromFile(Application.StartupPath + @"\collision.png");
 
 **Left, right, up, and down controls:**
 
@@ -121,4 +125,56 @@ int x2 = 260, y2 = 350
 
                     CheckLives();
 
+                }
+
+**Code used for meteoroid**
+
+![astroid 2](https://user-images.githubusercontent.com/51890733/63068823-c25eaf80-bf68-11e9-971a-743259f8136f.png)
+
+**Commands/variables**
+
+Random speed = new Random();
+
+int[] planetSpeed = new int[7];
+
+Rectangle[] area = new Rectangle[7];//area[0] to area[6]
+
+Random rand = new Random();
+
+ g.DrawImage(planet1, area[i]);
+
+ Image[] images = new Image[10];
+
+Image planet1;
+
+**Meteoroid scoring & player collision**
+
+        private void TmrPlanet_Tick(object sender, EventArgs e)
+        {
+            for (int i = 0; i <= 6; i++)
+            {
+                area[i].Y += planetSpeed[i];
+                //if spaceship collides with any planet lose a life and move planet to the top of the panel
+                if (area[i].IntersectsWith(areaSpaceship))
+                {
+                    area[i].Y = -30;
+                    lives -= 1; // reduce lives by 1
+                                //display the number of lives on the form
+                    TxtLives.Text = lives.ToString();
+
+                    player = Image.FromFile("collision.png");
+                    heart.Image = Image.FromFile("heartdmg.png");
+                    
+
+
+                    CheckLives();
+
+                }
+
+                if (area[i].Y > PnlGame.Height)
+                {
+                    area[i].Y = 20;
+                    score += 1; // add 1 to score
+                    LblScore1.Text = score.ToString();//display score on the form 
+                    LblScore1.ForeColor = Color.Green;
                 }
