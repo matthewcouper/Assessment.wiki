@@ -10,6 +10,8 @@ Rectangle areaSpaceship;
 
 Rectangle areaCollision;
 
+Rectangle areaOxygenInc;
+
 g.DrawImage(player, areaSpaceship);
 
 g.DrawImage(collision, areaCollision);
@@ -129,7 +131,7 @@ int x2 = 260, y2 = 350
 
 **Code used for meteoroid**
 
-![astroid 2](https://user-images.githubusercontent.com/51890733/63068823-c25eaf80-bf68-11e9-971a-743259f8136f.png)
+![thumb](https://user-images.githubusercontent.com/51890733/63069412-d60b1580-bf6a-11e9-958a-ca6ffd551900.png)
 
 **Commands/variables**
 
@@ -147,7 +149,7 @@ Random rand = new Random();
 
 Image planet1;
 
-**Meteoroid scoring & player collision**
+**Scoring & player collision**
 
         private void TmrPlanet_Tick(object sender, EventArgs e)
         {
@@ -178,3 +180,46 @@ Image planet1;
                     LblScore1.Text = score.ToString();//display score on the form 
                     LblScore1.ForeColor = Color.Green;
                 }
+
+**Random speed**
+
+            for (int i = 0; i < 7; i++)
+            {
+                area[i] = new Rectangle(x + 70 * i, y, 30, 30);
+                planetSpeed[i] = speed.Next(5, 10); //each planet has a random speed
+            }
+
+**Code used for oxygen**
+
+![oxygen](https://user-images.githubusercontent.com/51890733/63069330-917f7a00-bf6a-11e9-9d9b-822837139507.png)
+
+**Commands/variables**
+
+Rectangle areaOxygen = new Rectangle(0, 0, 35, 45);
+
+g.DrawImage(oxygen1, areaOxygen);
+
+Image oxygen = Image.FromFile(Application.StartupPath + @"\oxygen1.gif");
+
+Image[] images1 = new Image[10];
+
+**Contact with player**
+
+                if (areaSpaceship.IntersectsWith(areaOxygen))
+                {
+
+                    player = Image.FromFile("oxygeninc.png");
+
+                    areaOxygen.X = rand.Next(450);
+                    areaOxygen.Y = rand.Next(350);
+
+                    int timeLeft = int.Parse(lblOx.Text);  //getting the last value (the one from the label)
+                    timeLeft += 5; //adding 5
+                    lblOx.Text = timeLeft.ToString();  //adding it back to the label. 
+                }
+       
+**Code used for animations (arrays)**
+
+![oxygengif](https://user-images.githubusercontent.com/51890733/63069703-1ae37c00-bf6c-11e9-9d94-5e0a8c676db5.gif)     
+
+![Webp net-gifmaker (3)](https://user-images.githubusercontent.com/51890733/63069867-fdfb7880-bf6c-11e9-8716-bef7689d894f.gif)
