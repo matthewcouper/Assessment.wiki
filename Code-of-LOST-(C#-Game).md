@@ -9,6 +9,9 @@ bool left, right, up, down;
 Rectangle areaSpaceship;
 Rectangle areaCollision;
 
+  g.DrawImage(player, areaSpaceship);
+  g.DrawImage(collision, areaCollision);
+
  Image player = Image.FromFile(Application.StartupPath + @"\player.png");
 
 **Left, right, up, and down controls:**
@@ -80,3 +83,40 @@ Rectangle areaCollision;
             if (e.KeyData == Keys.Down) { down = false;}
 
         }
+
+**Collecting oxygen:**
+
+                if (areaSpaceship.IntersectsWith(areaOxygen))
+                {
+
+                    player = Image.FromFile("oxygeninc.png");
+
+                    areaOxygen.X = rand.Next(450);
+                    areaOxygen.Y = rand.Next(350);
+
+                    int timeLeft = int.Parse(lblOx.Text);  //getting the last value (the one from the label)
+                    timeLeft += 5; //adding 5
+                    lblOx.Text = timeLeft.ToString();  //adding it back to the label. 
+                }
+            
+**Asteroid collision:**
+
+            for (int i = 0; i <= 6; i++)
+            {
+                area[i].Y += planetSpeed[i];
+                //if spaceship collides with any planet lose a life and move planet to the top of the panel
+                if (area[i].IntersectsWith(areaSpaceship))
+                {
+                    area[i].Y = -30;
+                    lives -= 1; // reduce lives by 1
+                                //display the number of lives on the form
+                    TxtLives.Text = lives.ToString();
+
+                    player = Image.FromFile("collision.png");
+                    heart.Image = Image.FromFile("heartdmg.png");
+                    
+
+
+                    CheckLives();
+
+                }
