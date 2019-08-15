@@ -9,8 +9,10 @@ bool left, right, up, down;
 Rectangle areaSpaceship;
 Rectangle areaCollision;
 
-  g.DrawImage(player, areaSpaceship);
-  g.DrawImage(collision, areaCollision);
+g.DrawImage(player, areaSpaceship);
+g.DrawImage(collision, areaCollision);
+
+int x2 = 260, y2 = 350
 
  Image player = Image.FromFile(Application.StartupPath + @"\player.png");
 
