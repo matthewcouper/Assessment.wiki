@@ -2,7 +2,7 @@
 
 ![player](https://user-images.githubusercontent.com/51890733/62987814-ae964900-be95-11e9-96d4-67819f4b68e3.png)
 
-**_Commands/variables:_**
+_Commands/variables:_
 
 bool left, right, up, down;
 
@@ -22,7 +22,7 @@ int x2 = 260, y2 = 350
 
  Image collision = Image.FromFile(Application.StartupPath + @"\collision.png");
 
-**_Left, right, up, and down controls:_**
+_Left, right, up, and down controls:_
 
         {
             if (left) // if left arrow pressed
@@ -92,7 +92,7 @@ int x2 = 260, y2 = 350
 
         }
 
-**_Collecting oxygen:_**
+_Collecting oxygen:_
 
                 if (areaSpaceship.IntersectsWith(areaOxygen))
                 {
@@ -107,7 +107,7 @@ int x2 = 260, y2 = 350
                     lblOx.Text = timeLeft.ToString();  //adding it back to the label. 
                 }
             
-**_Asteroid collision:_**
+_Asteroid collision:_
 
             for (int i = 0; i <= 6; i++)
             {
@@ -133,7 +133,7 @@ int x2 = 260, y2 = 350
 
 ![thumb](https://user-images.githubusercontent.com/51890733/63069412-d60b1580-bf6a-11e9-958a-ca6ffd551900.png)
 
-**_Commands/variables_:**
+_Commands/variables:_
 
 Random speed = new Random();
 
@@ -149,7 +149,7 @@ Random rand = new Random();
 
 Image planet1;
 
-**_Scoring & player collision:_**
+_Scoring & player collision:_
 
         private void TmrPlanet_Tick(object sender, EventArgs e)
         {
@@ -181,7 +181,7 @@ Image planet1;
                     LblScore1.ForeColor = Color.Green;
                 }
 
-**_Random speed:_**
+_Random speed:_
 
             for (int i = 0; i < 7; i++)
             {
@@ -193,7 +193,7 @@ Image planet1;
 
 ![oxygen](https://user-images.githubusercontent.com/51890733/63069330-917f7a00-bf6a-11e9-9d9b-822837139507.png)
 
-**_Commands/variables:_**
+_Commands/variables:_
 
 Rectangle areaOxygen = new Rectangle(0, 0, 35, 45);
 
@@ -203,7 +203,7 @@ Image oxygen = Image.FromFile(Application.StartupPath + @"\oxygen1.gif");
 
 Image[] images1 = new Image[10];
 
-**_Contact with player:_**
+_Contact with player:_
 
                 if (areaSpaceship.IntersectsWith(areaOxygen))
                 {
@@ -224,7 +224,7 @@ Image[] images1 = new Image[10];
 
 ![Webp net-gifmaker (3)](https://user-images.githubusercontent.com/51890733/63069867-fdfb7880-bf6c-11e9-8716-bef7689d894f.gif)
 
-**_Commands/variables:_**
+_Commands/variables:_
 
 Rectangle[] area = new Rectangle[7];//area[0] to area[6]
 
@@ -239,7 +239,7 @@ Image planet1;
 Image oxygen1;
 
 
-**_Drawing graphics under array:_**
+_Drawing graphics under array:_
 
             for (int i = 0; i <= 6; i++)
             { 
@@ -249,7 +249,7 @@ Image oxygen1;
 
             }
 
-**_Timer for animation cycling:_**
+_Timer for animation cycling:_
 
         private void TmrAnim_Tick(object sender, EventArgs e)
         {
@@ -266,7 +266,7 @@ Image oxygen1;
 
             Invalidate();
 
-**_Assigning gifs to corros arrays:_**
+_Assigning gifs to corros arrays:_
 
             for (int i = 1; i <= 9; i++)
             {
@@ -284,7 +284,7 @@ Image oxygen1;
 
 ![ss](https://user-images.githubusercontent.com/51890733/63230410-50d07b00-c260-11e9-95e9-13681bea5424.PNG)
 
-**_Play (Start):_**
+_Play (Start):_
 
         private void MnuStart_Click(object sender, EventArgs e)
         {
@@ -307,7 +307,7 @@ Image oxygen1;
             lblOx.Visible = true;
             label2.Visible = true;
 
-**_Pause (Stop):_**
+_Pause (Stop):_
 
         private void MnuStop_Click(object sender, EventArgs e)
         {
@@ -320,3 +320,5 @@ Image oxygen1;
 **Code used for lives**
 
 ![lives](https://user-images.githubusercontent.com/51890733/63230492-7b6f0380-c261-11e9-8fe1-1dcf07194767.PNG)
+
+_Commands/variables:_
