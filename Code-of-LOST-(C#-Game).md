@@ -1,8 +1,8 @@
-**_Code used for player_**
+**Code used for player**
 
 ![player](https://user-images.githubusercontent.com/51890733/62987814-ae964900-be95-11e9-96d4-67819f4b68e3.png)
 
-**Commands/variables:**
+**_Commands/variables:_**
 
 bool left, right, up, down;
 
@@ -22,7 +22,7 @@ int x2 = 260, y2 = 350
 
  Image collision = Image.FromFile(Application.StartupPath + @"\collision.png");
 
-**Left, right, up, and down controls:**
+**_Left, right, up, and down controls:_**
 
         {
             if (left) // if left arrow pressed
@@ -92,7 +92,7 @@ int x2 = 260, y2 = 350
 
         }
 
-**Collecting oxygen:**
+**_Collecting oxygen:_**
 
                 if (areaSpaceship.IntersectsWith(areaOxygen))
                 {
@@ -107,7 +107,7 @@ int x2 = 260, y2 = 350
                     lblOx.Text = timeLeft.ToString();  //adding it back to the label. 
                 }
             
-**Asteroid collision:**
+**_Asteroid collision:_**
 
             for (int i = 0; i <= 6; i++)
             {
@@ -129,11 +129,11 @@ int x2 = 260, y2 = 350
 
                 }
 
-**_Code used for meteoroid_**
+**Code used for meteoroid**
 
 ![thumb](https://user-images.githubusercontent.com/51890733/63069412-d60b1580-bf6a-11e9-958a-ca6ffd551900.png)
 
-**Commands/variables:**
+**_Commands/variables_:**
 
 Random speed = new Random();
 
@@ -149,7 +149,7 @@ Random rand = new Random();
 
 Image planet1;
 
-**Scoring & player collision:**
+**_Scoring & player collision:_**
 
         private void TmrPlanet_Tick(object sender, EventArgs e)
         {
@@ -181,7 +181,7 @@ Image planet1;
                     LblScore1.ForeColor = Color.Green;
                 }
 
-**Random speed:**
+**_Random speed:_**
 
             for (int i = 0; i < 7; i++)
             {
@@ -189,11 +189,11 @@ Image planet1;
                 planetSpeed[i] = speed.Next(5, 10); //each planet has a random speed
             }
 
-**_Code used for oxygen_**
+**Code used for oxygen**
 
 ![oxygen](https://user-images.githubusercontent.com/51890733/63069330-917f7a00-bf6a-11e9-9d9b-822837139507.png)
 
-**Commands/variables:**
+**_Commands/variables:_**
 
 Rectangle areaOxygen = new Rectangle(0, 0, 35, 45);
 
@@ -203,7 +203,7 @@ Image oxygen = Image.FromFile(Application.StartupPath + @"\oxygen1.gif");
 
 Image[] images1 = new Image[10];
 
-**Contact with player:**
+**_Contact with player:_**
 
                 if (areaSpaceship.IntersectsWith(areaOxygen))
                 {
@@ -218,13 +218,13 @@ Image[] images1 = new Image[10];
                     lblOx.Text = timeLeft.ToString();  //adding it back to the label. 
                 }
        
-**_Code used for animations (arrays)_**
+**Code used for animations (arrays)**
 
 ![oxygengif](https://user-images.githubusercontent.com/51890733/63069703-1ae37c00-bf6c-11e9-9d94-5e0a8c676db5.gif)     
 
 ![Webp net-gifmaker (3)](https://user-images.githubusercontent.com/51890733/63069867-fdfb7880-bf6c-11e9-8716-bef7689d894f.gif)
 
-**Commands/variables:**
+**_Commands/variables:_**
 
 Rectangle[] area = new Rectangle[7];//area[0] to area[6]
 
@@ -239,7 +239,7 @@ Image planet1;
 Image oxygen1;
 
 
-**Drawing graphics under array:**
+**_Drawing graphics under array:_**
 
             for (int i = 0; i <= 6; i++)
             { 
@@ -249,7 +249,7 @@ Image oxygen1;
 
             }
 
-**Timer for animation cycling:**
+**_Timer for animation cycling:_**
 
         private void TmrAnim_Tick(object sender, EventArgs e)
         {
@@ -266,7 +266,7 @@ Image oxygen1;
 
             Invalidate();
 
-**Assigning gifs to corros arrays:**
+**_Assigning gifs to corros arrays:_**
 
             for (int i = 1; i <= 9; i++)
             {
@@ -279,3 +279,44 @@ Image oxygen1;
                 images1[i] = Image.FromFile(Application.StartupPath + @"\oxygen" + i.ToString() + ".gif");
             }
             oxygen1 = images1[1];
+
+**Code used for play/pause menu strip**
+
+![ss](https://user-images.githubusercontent.com/51890733/63230410-50d07b00-c260-11e9-95e9-13681bea5424.PNG)
+
+**_Play (Start):_**
+
+        private void MnuStart_Click(object sender, EventArgs e)
+        {
+            score = 0; //when game starts set the score to 0
+            LblScore1.Text = score.ToString(); //display the score on the form
+            TmrPlanet.Enabled = true; //start the timer to move the planets
+            TmrShip.Enabled = true; //start the timer to move the spaceship
+            TmrAnim.Enabled = true;//start the timer to animate the planets
+            lblOx.Text = "10"; //start from 10 seconds
+            TmrOx.Start();
+            title.Visible = false; //hide title card when play is clicked
+            title.Visible = false; //hide title card when play is clicked
+            pressplay.Visible = false; //hide title card when play is clicked
+            titlesmall.Visible = true; //show small title card when play is clicked
+            heart.Visible = true;
+            TxtLives.Visible = true;
+            LblScore1.Visible = true;
+            label4.Visible = true;
+            circle.Visible = true;
+            lblOx.Visible = true;
+            label2.Visible = true;
+
+**_Pause (Stop):_**
+
+        private void MnuStop_Click(object sender, EventArgs e)
+        {
+            TmrShip.Enabled = false;
+            TmrPlanet.Enabled = false;
+            TmrOx.Stop();
+
+        }
+
+**Code used for lives**
+
+![lives](https://user-images.githubusercontent.com/51890733/63230492-7b6f0380-c261-11e9-8fe1-1dcf07194767.PNG)
