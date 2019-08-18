@@ -339,6 +339,8 @@ _End game if no lives left:_
             }
         }
 
-_Change heart graphic to red to communicate loss of life_
+_Change heart graphic to red to communicate loss of life:_
 
 heart.Image = Image.FromFile("heartdmg.png");
+
+**Code used for name text box**
