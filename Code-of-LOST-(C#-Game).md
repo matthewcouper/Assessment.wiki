@@ -266,7 +266,7 @@ Image oxygen1;
 
             Invalidate();
 
-**Text:**
+**Assigning gifs to corros arrays:**
 
             for (int i = 1; i <= 9; i++)
             {
