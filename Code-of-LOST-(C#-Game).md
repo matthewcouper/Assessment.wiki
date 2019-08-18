@@ -385,6 +385,6 @@ _To check and display letters entered, to cancel letter loop if characters are a
 
 **Code used for score**
 
-![score](https://user-images.githubusercontent.com/51890733/63230690-4dd78980-c264-11e9-8b93-a7cd7ddea630.PNG)# 
+![score](https://user-images.githubusercontent.com/51890733/63230690-4dd78980-c264-11e9-8b93-a7cd7ddea630.PNG)
 
 _he_
