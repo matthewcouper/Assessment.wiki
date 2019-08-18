@@ -1,8 +1,8 @@
-**Code used for player**
+**_Code used for player_**
 
 ![player](https://user-images.githubusercontent.com/51890733/62987814-ae964900-be95-11e9-96d4-67819f4b68e3.png)
 
-**Commands/variables**
+**Commands/variables:**
 
 bool left, right, up, down;
 
@@ -129,11 +129,11 @@ int x2 = 260, y2 = 350
 
                 }
 
-**Code used for meteoroid**
+**_Code used for meteoroid_**
 
 ![thumb](https://user-images.githubusercontent.com/51890733/63069412-d60b1580-bf6a-11e9-958a-ca6ffd551900.png)
 
-**Commands/variables**
+**Commands/variables:**
 
 Random speed = new Random();
 
@@ -149,7 +149,7 @@ Random rand = new Random();
 
 Image planet1;
 
-**Scoring & player collision**
+**Scoring & player collision:**
 
         private void TmrPlanet_Tick(object sender, EventArgs e)
         {
@@ -181,7 +181,7 @@ Image planet1;
                     LblScore1.ForeColor = Color.Green;
                 }
 
-**Random speed**
+**Random speed:**
 
             for (int i = 0; i < 7; i++)
             {
@@ -189,11 +189,11 @@ Image planet1;
                 planetSpeed[i] = speed.Next(5, 10); //each planet has a random speed
             }
 
-**Code used for oxygen**
+**_Code used for oxygen_**
 
 ![oxygen](https://user-images.githubusercontent.com/51890733/63069330-917f7a00-bf6a-11e9-9d9b-822837139507.png)
 
-**Commands/variables**
+**Commands/variables:**
 
 Rectangle areaOxygen = new Rectangle(0, 0, 35, 45);
 
@@ -203,7 +203,7 @@ Image oxygen = Image.FromFile(Application.StartupPath + @"\oxygen1.gif");
 
 Image[] images1 = new Image[10];
 
-**Contact with player**
+**Contact with player:**
 
                 if (areaSpaceship.IntersectsWith(areaOxygen))
                 {
@@ -218,8 +218,50 @@ Image[] images1 = new Image[10];
                     lblOx.Text = timeLeft.ToString();  //adding it back to the label. 
                 }
        
-**Code used for animations (arrays)**
+**_Code used for animations (arrays)_**
 
 ![oxygengif](https://user-images.githubusercontent.com/51890733/63069703-1ae37c00-bf6c-11e9-9d94-5e0a8c676db5.gif)     
 
 ![Webp net-gifmaker (3)](https://user-images.githubusercontent.com/51890733/63069867-fdfb7880-bf6c-11e9-8716-bef7689d894f.gif)
+
+**Commands/variables:**
+
+Rectangle[] area = new Rectangle[7];//area[0] to area[6]
+
+Image[] images = new Image[10];
+
+Image[] images1 = new Image[10];
+
+int count;
+
+Image planet1;
+
+Image oxygen1;
+
+
+**Drawing graphics under array:**
+
+            for (int i = 0; i <= 6; i++)
+            { 
+                g.DrawImage(planet1, area[i]);
+                g.DrawImage(oxygen1, areaOxygen);
+
+
+            }
+
+**Timer for animation cycling:**
+
+        private void TmrAnim_Tick(object sender, EventArgs e)
+        {
+            //we cycle through each element of the images array creating the animation
+            planet1 = images[count];
+            count++;
+            if (count > 9)
+                count = 1;
+
+            oxygen1 = images1[count];
+            count++;
+            if (count > 9)
+                count = 1;
+
+            Invalidate();
