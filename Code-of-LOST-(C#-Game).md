@@ -353,7 +353,7 @@ string context = TxtName.Text;
 
 bool isletter = true;
 
-_To check and display letters entered, and to cancel letter loop if characters are attempted to be entered:_
+_To check and display letters entered, to cancel letter loop if characters are attempted to be entered, to refocus on text box when loop is canceled, and to enable play menu strip when letters are entered:_
 
         private void TxtName_TextChanged(object sender, EventArgs e)
         {   string context = TxtName.Text;
