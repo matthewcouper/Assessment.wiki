@@ -339,7 +339,7 @@ _End game if no lives left:_
             }
         }
 
-_Change heart graphic to red to communicate loss of life:_
+_Change heart graphic to red to communicate loss of life to end user:_
 
 heart.Image = Image.FromFile("heartdmg.png");
 
@@ -353,7 +353,7 @@ string context = TxtName.Text;
 
 bool isletter = true;
 
-_To check and display letters entered, to cancel letter loop if characters are attempted to be entered, to refocus on text box when loop is canceled, and to enable play menu strip when letters are entered:_
+_To check and display letters entered, to cancel letter loop if characters are attempted to be entered, to refocus on text box when loop is canceled, and to enable "play" menu strip button when letters are entered:_
 
         private void TxtName_TextChanged(object sender, EventArgs e)
         {   string context = TxtName.Text;
@@ -387,4 +387,16 @@ _To check and display letters entered, to cancel letter loop if characters are a
 
 ![score](https://user-images.githubusercontent.com/51890733/63230690-4dd78980-c264-11e9-8b93-a7cd7ddea630.PNG)
 
-_he_
+_Commands/variables:_
+
+int score = 0;
+
+_Adding point to label if meteoroid passes the visible panel and changing text colour to green to communicate increase in score to end user:_
+
+                if (area[i].Y > PnlGame.Height)
+                {
+                    area[i].Y = 20;
+                    score += 1; // add 1 to score
+                    LblScore1.Text = score.ToString();//display score on the form 
+                    LblScore1.ForeColor = Color.Green;
+                }
