@@ -404,3 +404,5 @@ _Adding point to label if meteoroid passes the visible panel and changing text c
 **Code used for oxygen label**
 
 ![oxygenlabel](https://user-images.githubusercontent.com/51890733/63230763-4b296400-c265-11e9-8fcf-b3332f8c620e.PNG)
+
+_Commands/variables:_
