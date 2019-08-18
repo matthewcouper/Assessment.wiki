@@ -265,3 +265,17 @@ Image oxygen1;
                 count = 1;
 
             Invalidate();
+
+**Text:**
+
+            for (int i = 1; i <= 9; i++)
+            {
+                images[i] = Image.FromFile(Application.StartupPath + @"\planet" + i.ToString() + ".gif");
+            }
+            planet1 = images[1];
+
+            for (int i = 1; i <= 9; i++)
+            {
+                images1[i] = Image.FromFile(Application.StartupPath + @"\oxygen" + i.ToString() + ".gif");
+            }
+            oxygen1 = images1[1];
