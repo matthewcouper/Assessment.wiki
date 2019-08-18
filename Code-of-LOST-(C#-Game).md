@@ -344,3 +344,41 @@ _Change heart graphic to red to communicate loss of life:_
 heart.Image = Image.FromFile("heartdmg.png");
 
 **Code used for name text box**
+
+![name](https://user-images.githubusercontent.com/51890733/63230589-bf163d00-c262-11e9-8136-fb3e6ee5fd96.PNG)
+
+_Commands/variables:_
+
+string context = TxtName.Text;
+
+bool isletter = true;
+
+_To check and display letters entered, and to cancel letter loop if characters are attempted to be entered:_
+
+        private void TxtName_TextChanged(object sender, EventArgs e)
+        {   string context = TxtName.Text;
+            bool isletter = true;
+            //for loop checks for letters as characters are entered
+            for (int i = 0; i < context.Length; i++)
+            {
+                if (!char.IsLetter(context[i]))// if current character not a letter
+                {
+                    isletter = false;//make isletter false
+                    break; // exit the for loop
+                }
+
+            }
+
+            // if not a letter clear the textbox and focus on it
+            // to enter name again
+            if (isletter == false)
+            {
+                TxtName.Clear();
+                TxtName.Focus();
+            }
+            else
+            {
+                MnuStart.Enabled = true;
+            }
+
+        }
