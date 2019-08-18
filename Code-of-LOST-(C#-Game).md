@@ -322,3 +322,23 @@ _Pause (Stop):_
 ![lives](https://user-images.githubusercontent.com/51890733/63230492-7b6f0380-c261-11e9-8fe1-1dcf07194767.PNG)
 
 _Commands/variables:_
+
+ int lives = 5;
+
+_End game if no lives left:_
+
+       private void CheckLives()
+        {
+            if (lives == 0)
+            {
+                TmrPlanet.Enabled = false;
+                TmrShip.Enabled = false;
+                TmrOx.Enabled = false;
+                MessageBox.Show("Game Over \n \n Body of Astronaut #237 found in the emptiness of space. \n Cause of death: Severe meteoroid collision.");
+
+            }
+        }
+
+_Change heart graphic to red to communicate loss of life_
+
+heart.Image = Image.FromFile("heartdmg.png");
