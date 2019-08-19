@@ -401,8 +401,55 @@ _Adding point to label if meteoroid passes the visible panel and changing text c
                     LblScore1.ForeColor = Color.Green;
                 }
 
-**Code used for oxygen label**
+**Code used for oxygen metre**
 
 ![oxygenlabel](https://user-images.githubusercontent.com/51890733/63230763-4b296400-c265-11e9-8fcf-b3332f8c620e.PNG)
 
 _Commands/variables:_
+
+Image oxygen = Image.FromFile(Application.StartupPath + @"\oxygen1.gif");
+
+lblOx.Text = "10"; //start from 10 seconds
+
+_Timer for oxygen metre, removing one value for each interval and adding back it back to the label, making text colour red if label goes below "5" to communicate the low amount of oxygen left to end user, and ending the game if label reads as "0":_
+
+        private void TmrOx_Tick(object sender, EventArgs e)
+
+        {
+            int timeLeft = int.Parse(lblOx.Text);  //getting the last value (the one from the label)
+            timeLeft -= 1; //subtracting 1
+            lblOx.Text = timeLeft.ToString();  //adding it back to the label. 
+
+            if (int.Parse(lblOx.Text) == 5)
+            {
+                lblOx.ForeColor = Color.Red;
+            }
+            if (int.Parse(lblOx.Text) == 4)
+            {
+                lblOx.ForeColor = Color.Red;
+            }
+            if (int.Parse(lblOx.Text) == 3)
+            {
+                lblOx.ForeColor = Color.Red;
+            }
+            if (int.Parse(lblOx.Text) == 2)
+            {
+                lblOx.ForeColor = Color.Red;
+            }
+            if (int.Parse(lblOx.Text) == 1)
+            {
+                lblOx.ForeColor = Color.Red;
+            }
+            if (int.Parse(lblOx.Text) == 0)  //if the countdown reaches '0', we stop it
+            {
+                TmrOx.Stop();
+                TmrPlanet.Enabled = false;
+                TmrShip.Enabled = false;
+                MessageBox.Show("Game Over \n \n Body of Astronaut #237 found in the emptiness of space. \n Cause of death: Suffocation. ");
+            }
+
+_Adding a value of "5" when player makes contact with oxygen:_
+
+                    int timeLeft = int.Parse(lblOx.Text);  //getting the last value (the one from the label)
+                    timeLeft += 5; //adding 5
+                    lblOx.Text = timeLeft.ToString();  //adding it back to the label. 
