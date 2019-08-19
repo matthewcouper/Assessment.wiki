@@ -1,3 +1,9 @@
 ![postersmall](https://user-images.githubusercontent.com/51890733/63304435-1ede1800-c337-11e9-8801-a8fdb024e175.png)
 
 _"Space is scary. You, Astronaut #237, awake without your ship and your oxygen levels are rapidly depleting. Stay alive for as long as you can."_
+
+![Capture](https://user-images.githubusercontent.com/51890733/63304815-7f218980-c338-11e9-9fac-fb01c70d4fdf.PNG)
+
+**The game:**
+
+LOST is a game that forces the player to constantly move around the screen in order to stay alive, all while a barrage of meteoroids create dangerous obstacles for the player to overcome. Your oxygen levels are constantly depleting, in order to stay afloat you need to collect oxygen, every second counts.
