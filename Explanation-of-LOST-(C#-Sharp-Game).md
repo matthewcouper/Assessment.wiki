@@ -14,4 +14,4 @@ I have ensured the game is suitable for my chosen target audience, that being ye
 
 **Implications:**
 
-Images are taken from pixelartmaker.com and artstation.com, both are open source/copyright free sites for pixel art sprites and art.
+Images are taken from pixelartmaker.com and artstation.com, both are open source/copyright free sites (in most cases) for pixel art sprites and art.
