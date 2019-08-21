@@ -15,3 +15,5 @@ I have ensured the game is suitable for my chosen target audience, that being ye
 **Implications:**
 
 Images are taken from pixelartmaker.com and artstation.com, both are open source/copyright free sites (in most cases) for pixel art sprites and art.
+
+For aesthetic purposes, the form UI is designed to accessibly communicate to the end user what variables (health, oxygen, score) are important to the game without too much visual clutter.
