@@ -20,5 +20,3 @@ For aesthetic and usability purposes, the form UI is designed to accessibly comm
 
 Functionally, I have given the player full directional controls rather than the linear left and right controls of our practice games. I did this by adding two blocks of code and additions to the bool.
 
-
-
