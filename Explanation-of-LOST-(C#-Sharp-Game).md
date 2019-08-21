@@ -16,4 +16,9 @@ I have ensured the game is suitable for my chosen target audience, that being ye
 
 Images are taken from pixelartmaker.com and artstation.com, both are open source/copyright free sites (in most cases) for pixel art sprites and art.
 
-For aesthetic purposes, the form UI is designed to accessibly communicate to the end user what variables (health, oxygen, score) are important to the game without too much visual clutter.
+For aesthetic and usability purposes, the form UI is designed to accessibly communicate to the end user what variables (health, oxygen, score) are important to the game without too much visual clutter.
+
+Functionally, I have given the player full directional controls rather than the linear left and right controls of our practice games. I did this by adding two blocks of code and additions to the bool.
+
+
+
