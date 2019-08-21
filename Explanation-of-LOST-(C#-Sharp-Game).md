@@ -6,4 +6,4 @@ _"Space is scary. You, Astronaut #237, awake without your ship and your oxygen l
 
 **The game:**
 
-LOST is a game that forces the player to constantly move around the screen in order to stay alive, all while a barrage of meteoroids create dangerous obstacles for the player to overcome. Your oxygen levels are constantly depleting, in order to stay afloat you need to collect oxygen, every second counts.
+LOST is a game that forces the player to constantly move around the screen in order to stay alive, all while a barrage of meteoroids create dangerous obstacles for the player to overcome. Your oxygen levels are constantly depleting, in order to stay afloat you need to collect oxygen, every second counts. This oxygen mechanic creates tense moments for the end user while playing and doesn't allow you to stay in one place for too long for fast paced gameplay
