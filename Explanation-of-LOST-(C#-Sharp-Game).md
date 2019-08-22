@@ -71,3 +71,4 @@ Functionally, I have given the player full directional controls rather than the 
                 }
 
 _bool left, right, up, down;_
+
