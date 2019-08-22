@@ -18,5 +18,56 @@ Images are taken from pixelartmaker.com and artstation.com, both are open source
 
 For aesthetic and usability purposes, the form UI is designed to accessibly communicate to the end user what variables (health, oxygen, score) are important to the game without too much visual clutter.
 
-Functionally, I have given the player full directional controls rather than the linear left and right controls of our practice games. I did this by adding two blocks of code and additions to the bool.
+Functionally, I have given the player full directional controls rather than the linear left and right controls of our practice games. I did this by adding two blocks of code and additions to the bool:
 
+        private void TmrShip_Tick(object sender, EventArgs e)
+        {
+            if (left) // if left arrow pressed
+            {
+                if (areaSpaceship.X < 10) //check to see if spaceship within 10 of left side
+                {
+                    areaSpaceship.X = 10; //if it is < 10 away "bounce" it (set position at 10)
+                }
+                else
+                {
+                    areaSpaceship.X -= 7; //else move 5 to the left
+                }
+            }
+
+            if (right) // if right arrow key pressed
+            {
+                if (areaSpaceship.X > PnlGame.Width - 40)// is spaceship within 40 of right side
+                {
+                    areaSpaceship.X = PnlGame.Width - 40;
+                }
+                else
+                {
+                    areaSpaceship.X += 7;
+                }
+            }
+
+            if (up) // if up arrow pressed
+            {
+                if (areaSpaceship.Y < 10) //check to see if spaceship within 10 of left side
+                {
+                    areaSpaceship.Y = 10; //if it is < 10 away "bounce" it (set position at 10)
+                }
+                else
+                {
+                    areaSpaceship.Y -= 7; //else move 5 to the left
+                }
+            }
+
+                if (down) //if down arrow pressed
+                {
+                    if (areaSpaceship.Y < 10) //check to see if spaceship within 10 of left side
+                    {
+                        areaSpaceship.Y = 10; //if it is < 10 away "bounce" it (set position at 10)
+                    }
+                    else
+                    {
+                        areaSpaceship.Y += 7; //else move 5 to the left
+                    }
+                }
+
+_bool left, right, up, down;_
