@@ -72,3 +72,10 @@ Functionally, I have given the player full directional controls rather than the 
 
 _bool left, right, up, down;_
 
+**Functionality:**
+
+To avoid glitchy and irritating panel flickering, I've added a segment of code that avoids this issue:
+
+            PnlGame.Invalidate();
+            typeof(Panel).InvokeMember("DoubleBuffered", BindingFlags.SetProperty | BindingFlags.Instance | BindingFlags.NonPublic, null, PnlGame, new object[] { true });
+
