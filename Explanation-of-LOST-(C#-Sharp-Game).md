@@ -12,9 +12,11 @@ LOST is a game that forces the player to constantly move around the screen in or
 
 I have ensured the game is suitable for my chosen target audience, that being year 11 students. This is because the pixel art design is simple yet stimulating for the end user and the space theme could be relatively interesting and appropriate to the audience. The gameplay is very simple yet requires strong attention to succeed which is appropriate for my target audience.
 
-**Implications:**
+**Intellectual property:**
 
-Images are taken from pixelartmaker.com and artstation.com, both are open source/copyright free sites (in most cases) for pixel art sprites and art.
+Images are taken from pixelartmaker.com and artstation.com, both are open source/copyright free sites (in most cases) for pixel art sprites and art. I have also credited all images and sprites used in the GitHub readme.
+
+**Aesthetic**
 
 For aesthetic and usability purposes, the form UI is designed to accessibly communicate to the end user what variables (health, oxygen, score) are important to the game without too much visual clutter.
 
