@@ -18,7 +18,15 @@ Images are taken from pixelartmaker.com and artstation.com, both are open source
 
 **Aesthetic**
 
+There is a consistent pixel art aesthetic (most images are taken from pixelartmaker.com, an open source/copyright free site) for visual appeal.
+
 For aesthetic and usability purposes, the form UI is designed to accessibly communicate to the end user what variables (health, oxygen, score) are important to the game without too much visual clutter.
+
+I have created a gif array loop for the asteroid gifs and oxygen gifs for more visually stimulating/engaging graphics.
+
+To visually communicate to the end user a positive or negative interaction, e.g, collecting oxygen or colliding with an asteroid, I have created two graphics that will highlight the player with a red or green overlay when these instances occur.
+
+
 
 **Functionality:**
 
