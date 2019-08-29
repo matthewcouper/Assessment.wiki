@@ -14,7 +14,9 @@ I have ensured the game is suitable for my chosen target audience, that being ye
 
 **Intellectual property:**
 
-Images are taken from pixelartmaker.com and artstation.com, both are open source/copyright free sites (in most cases) for pixel art sprites and art. I have also credited all images and sprites used in the GitHub readme.
+Images are taken from pixelartmaker.com and artstation.com, both are open source/copyright free sites (in most cases) for pixel art sprites and art. 
+
+I have also given credit to all images and sprites used in the GitHub readme.
 
 **Aesthetic**
 
@@ -32,7 +34,7 @@ To visually communicate to the end user a positive or negative interaction, e.g,
 
 Functionally, I have given the player full directional controls rather than the linear left and right controls of our practice games. I did this by adding two blocks of code and additions to the bool:
 
-private void TmrShip_Tick(object sender, EventArgs e)
+        private void TmrShip_Tick(object sender, EventArgs e)
         {
             if (left) // if left arrow pressed
             {
